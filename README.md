@@ -5,7 +5,7 @@
 
 <p align="center">
   <img
-    widt      <td><a href="https://www.npmjs.com/package/@vtmn/css-navbar"><img src="https://img.shields.io/npm/v/@vtmn/css-navbar?style=flat&logo=npm" alt="npm version" /></a></td>"300px"
+    width="300px"
     src="https://user-images.githubusercontent.com/9600228/102414461-e3b92b00-3ff6-11eb-9c96-5f37c4d5e02c.png#gh-light-mode-only"
     alt="Vitamin Decathlon Design System logo" />
   <img
